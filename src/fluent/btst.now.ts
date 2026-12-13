@@ -1,4 +1,4 @@
-import { DateColumn, StringColumn, Table } from "@servicenow/sdk/core"
+import { BooleanColumn, DateColumn, StringColumn, Table } from "@servicenow/sdk/core"
 
 export const x_2216795_hw_to_do = Table({
     name: 'x_2216795_hw_to_do',
@@ -16,5 +16,6 @@ export const x_2216795_hw_to_do = Table({
             },
         }),
         task: StringColumn({ label: 'Task', maxLength: 120 }),
+        bool: BooleanColumn({ label: 'Bool' }),
     },
 })

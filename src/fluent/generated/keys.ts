@@ -28,11 +28,66 @@ declare global {
                 }
                 composite: [
                     {
+                        table: 'sys_ui_list_element'
+                        id: '002388f303614b23a39bd03cf66044cb'
+                        key: {
+                            list_id: {
+                                id: '07e888b057084b6c828960a4905b8e11'
+                                key: {
+                                    name: 'x_2216795_hw_dum1'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list'
+                        id: '07e888b057084b6c828960a4905b8e11'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '1ea8ade6eabb496395b92762dce7ae07'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
+                            element: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '3b07965bce5c457891df2c6d1edbfae0'
                         key: {
                             name: 'x_2216795_hw_to_do'
                             element: 'deadline'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '3c3430f07c0544ec98dcb8ef09ebef2f'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
                         }
                     },
                     {
@@ -42,6 +97,29 @@ declare global {
                             name: 'x_2216795_hw_to_do'
                             element: 'task'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '459bcc4b7440407b92a4d00114c51de1'
+                        key: {
+                            list_id: {
+                                id: '07e888b057084b6c828960a4905b8e11'
+                                key: {
+                                    name: 'x_2216795_hw_dum1'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'bool'
                         }
                     },
                     {
@@ -57,6 +135,44 @@ declare global {
                         key: {
                             name: 'x_2216795_hw_to_do'
                             element: 'task'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: '5164c215b27e4267a16dbfdb3f361c35'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
+                            caption: 'Dum1'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '53faac5ec407458cbc922a1f6d667701'
+                        key: {
+                            list_id: {
+                                id: '07e888b057084b6c828960a4905b8e11'
+                                key: {
+                                    name: 'x_2216795_hw_dum1'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'sys_created_on'
                         }
                     },
                     {
@@ -93,6 +209,39 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form_section'
+                        id: '9641fb5ca2ab4f2fa2c0cdd4466f90fb'
+                        key: {
+                            sys_ui_form: {
+                                id: 'ba81573f4fd045218aa5292335b7ffff'
+                                key: {
+                                    name: 'x_2216795_hw_dum1'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '5164c215b27e4267a16dbfdb3f361c35'
+                                key: {
+                                    name: 'x_2216795_hw_dum1'
+                                    caption: 'Dum1'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '96eb97f7a1e14fd2a6e4f6df1d569aac'
                         key: {
@@ -101,6 +250,21 @@ declare global {
                             value: 'delegate'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_db_object'
+                        id: '9fa1bb8af5144a76aa0fd4172991876f'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '9fde23631c0240329a38e69185973715'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
+                            element: 'bool'
                         }
                     },
                     {
@@ -113,11 +277,34 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form'
+                        id: 'ba81573f4fd045218aa5292335b7ffff'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'c1cd18fc91824217a18bbebc0a6bc5b0'
                         key: {
                             name: 'x_2216795_hw_to_do'
                             element: 'bool'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'c436c8a36ad443ed90d9b65d0bb921fd'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
+                            element: 'NULL'
+                            language: 'en'
                         }
                     },
                     {
@@ -135,6 +322,36 @@ declare global {
                         key: {
                             name: 'x_2216795_hw_to_do'
                             element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'd9d83d6363db4010950946bf431b4b2d'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
+                            element: 'name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'e212255bbb2b4fbe9d26736f9b3ec041'
+                        key: {
+                            sys_ui_section: {
+                                id: '5164c215b27e4267a16dbfdb3f361c35'
+                                key: {
+                                    name: 'x_2216795_hw_dum1'
+                                    caption: 'Dum1'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'name'
+                            position: '0'
                         }
                     },
                     {
@@ -165,6 +382,46 @@ declare global {
                             value: 'decide'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'f58fd48039914427b2e98b34e6b0b50a'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
+                            element: 'name'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'fb3f9333b6d94a209c7603b15dab1e51'
+                        key: {
+                            sys_ui_section: {
+                                id: '5164c215b27e4267a16dbfdb3f361c35'
+                                key: {
+                                    name: 'x_2216795_hw_dum1'
+                                    caption: 'Dum1'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'bool'
+                            position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'ff23f0a741da4102afab50b40fd8dc28'
+                        key: {
+                            name: 'x_2216795_hw_dum1'
+                            element: 'bool'
+                            language: 'en'
                         }
                     },
                     {
