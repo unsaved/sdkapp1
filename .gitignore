@@ -4,4 +4,5 @@ dist/
 node_modules/
 target/
 *.tsbuildinfo
-.jest_cache@tyhpes/
+.jest_cache
+@types/
