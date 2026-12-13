@@ -6,7 +6,7 @@ import { showStateUpdate } from '../server/script'
 ClientScript({
     $id: Now.ID['cs0'],
     name: 'my_client_script',
-    table: 'incident',
+    table: 'incidx_2216795_hw_to_doent',
     active: true,
     applies_extended: false,
     global: true,
@@ -24,7 +24,7 @@ ClientScript({
 BusinessRule({
     $id: Now.ID['br0'],
     action: ['update'],
-    table: 'incident',
+    table: 'x_2216795_hw_to_do',
     script: showStateUpdate,
     name: 'LogStateChange',
     order: 100,
