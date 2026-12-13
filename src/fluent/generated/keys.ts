@@ -84,6 +84,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '7d4a850942fe4fd98868461f7ede0f3c'
+                        key: {
+                            name: 'x_2216795_hw_to_do'
+                            element: 'bool'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '96eb97f7a1e14fd2a6e4f6df1d569aac'
                         key: {
@@ -101,6 +110,14 @@ declare global {
                             name: 'x_2216795_hw_to_do'
                             element: 'matrix'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'c1cd18fc91824217a18bbebc0a6bc5b0'
+                        key: {
+                            name: 'x_2216795_hw_to_do'
+                            element: 'bool'
                         }
                     },
                     {
